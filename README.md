@@ -37,11 +37,11 @@ These repositories show my engineering approach to AI security and governance. E
 [![Profile update status](https://github.com/shanemhamilton/shanemhamilton/actions/workflows/shift-report.yml/badge.svg?branch=main)](https://github.com/shanemhamilton/shanemhamilton/actions/workflows/shift-report.yml)
 
 <!-- SHIFT-REPORT:START -->
-**Portfolio snapshot — checked 2026-12-08 03:48 UTC**
+**Portfolio snapshot — checked 2026-12-09 03:51 UTC**
 
 | Project | Latest default-branch commit (UTC) | Latest stable release (UTC) |
 |---|---|---|
-| [llm-prompt-guard](https://github.com/shanemhamilton/llm-prompt-guard) | [dcbed2c](https://github.com/shanemhamilton/llm-prompt-guard/commit/dcbed2ccbfbad9ecc5ec0f2bc5fd9a83dfacbfc2) — 2026-12-07 | [v2.3.0](https://github.com/shanemhamilton/llm-prompt-guard/releases/tag/v2.3.0) — 2026-10-21 |
+| [llm-prompt-guard](https://github.com/shanemhamilton/llm-prompt-guard) | [d9c7674](https://github.com/shanemhamilton/llm-prompt-guard/commit/d9c76745a81f03f24fbe1293c7344abe6ba753d7) — 2026-12-08 | [v2.3.0](https://github.com/shanemhamilton/llm-prompt-guard/releases/tag/v2.3.0) — 2026-10-21 |
 | [bugsweep](https://github.com/shanemhamilton/bugsweep) | [354baff](https://github.com/shanemhamilton/bugsweep/commit/354baff4806f271708ae344067c14910224a1b85) — 2026-11-27 | [v0.8.0](https://github.com/shanemhamilton/bugsweep/releases/tag/v0.8.0) — 2026-10-11 |
 | [nightshift](https://github.com/shanemhamilton/nightshift) | [892128c](https://github.com/shanemhamilton/nightshift/commit/892128c8b860b91dd51780b8de5bf40468a34450) — 2026-07-05 | [v0.8.0](https://github.com/shanemhamilton/nightshift/releases/tag/v0.8.0) — 2026-07-05 |
 | [baton](https://github.com/shanemhamilton/baton) | [ebf34de](https://github.com/shanemhamilton/baton/commit/ebf34de5361a3b35e9e32d5cafe706e890df6afc) — 2026-09-22 | [v2.2.0](https://github.com/shanemhamilton/baton/releases/tag/v2.2.0) — 2026-09-22 |
