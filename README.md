@@ -37,13 +37,13 @@ These repositories show my engineering approach to AI security and governance. E
 [![Profile update status](https://github.com/shanemhamilton/shanemhamilton/actions/workflows/shift-report.yml/badge.svg?branch=main)](https://github.com/shanemhamilton/shanemhamilton/actions/workflows/shift-report.yml)
 
 <!-- SHIFT-REPORT:START -->
-**Portfolio snapshot — checked 2026-12-21 03:49 UTC**
+**Portfolio snapshot — checked 2026-12-22 03:48 UTC**
 
 | Project | Latest default-branch commit (UTC) | Latest stable release (UTC) |
 |---|---|---|
-| [llm-prompt-guard](https://github.com/shanemhamilton/llm-prompt-guard) | [e66b8f5](https://github.com/shanemhamilton/llm-prompt-guard/commit/e66b8f53508f7f2dfe6579ea288e4eca5f06a9ba) — 2026-12-14 | [v2.3.1](https://github.com/shanemhamilton/llm-prompt-guard/releases/tag/v2.3.1) — 2026-12-10 |
+| [llm-prompt-guard](https://github.com/shanemhamilton/llm-prompt-guard) | [5eeecca](https://github.com/shanemhamilton/llm-prompt-guard/commit/5eeecca5f9865b8c4405244fafb05eaf78c8c616) — 2026-12-21 | [v2.4.0](https://github.com/shanemhamilton/llm-prompt-guard/releases/tag/v2.4.0) — 2026-12-21 |
 | [bugsweep](https://github.com/shanemhamilton/bugsweep) | [fa00a6b](https://github.com/shanemhamilton/bugsweep/commit/fa00a6b82bc88f56838820265456c734a8f767c3) — 2026-12-11 | [v0.8.1](https://github.com/shanemhamilton/bugsweep/releases/tag/v0.8.1) — 2026-12-10 |
-| [nightshift](https://github.com/shanemhamilton/nightshift) | [fc1a99b](https://github.com/shanemhamilton/nightshift/commit/fc1a99b9fa5b082e0ad6076d5f30a300be263ff0) — 2026-12-11 | [v0.8.0](https://github.com/shanemhamilton/nightshift/releases/tag/v0.8.0) — 2026-07-05 |
+| [nightshift](https://github.com/shanemhamilton/nightshift) | [727b2e2](https://github.com/shanemhamilton/nightshift/commit/727b2e226c2935515c6487376971c9c7f7d6c0e8) — 2026-12-22 | [v0.8.0](https://github.com/shanemhamilton/nightshift/releases/tag/v0.8.0) — 2026-07-05 |
 | [baton](https://github.com/shanemhamilton/baton) | [ebf34de](https://github.com/shanemhamilton/baton/commit/ebf34de5361a3b35e9e32d5cafe706e890df6afc) — 2026-09-22 | [v2.2.0](https://github.com/shanemhamilton/baton/releases/tag/v2.2.0) — 2026-09-22 |
 | [unify-agent-docs](https://github.com/shanemhamilton/unify-agent-docs) | [9d5881c](https://github.com/shanemhamilton/unify-agent-docs/commit/9d5881c35e329f0d2c3e2c58e72852049656466c) — 2026-06-14 | [v1.1.0](https://github.com/shanemhamilton/unify-agent-docs/releases/tag/v1.1.0) — 2026-06-14 |
 | [smokejumper](https://github.com/shanemhamilton/smokejumper) | [e5ac4d0](https://github.com/shanemhamilton/smokejumper/commit/e5ac4d00965b5f084144c42781a5cfbec68cab4e) — 2026-12-11 | [smokejumper--v1.0.0](https://github.com/shanemhamilton/smokejumper/releases/tag/smokejumper--v1.0.0) — 2026-06-10 |
